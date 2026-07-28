@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: whiteboard-backend-websocket
+server:
+  port: 8081
+  tomcat:
+    max-http-form-post-size: 10MB
